@@ -16,17 +16,11 @@ I am passionate about early childhood development, and how children learn to und
 
 I am originally from Adelaide, Australia, where I have been completing a PhD under the supervision of [Dr Nicole Nelson](https://researchers.adelaide.edu.au/profile/nicole.nelson) and [Dr Mark Kohler](https://researchers.adelaide.edu.au/profile/mark.kohler). 
 
+I am open to research roles broadly in the space of developmental, social, and cognitive psychology.
 
-<div class="news-box">
+<div style="border: 1px solid #d0d7de; border-radius: 6px; padding: 0.7em 1em; margin: 1.5em 0; display: flex; align-items: center; gap: 0.8em;">
+  <img src="/images/familiar-faces.jpg" alt="" style="width: 40px; height: 40px; object-fit: cover; border-radius: 4px; flex-shrink: 0;">
   <a href="https://adelaide.edu.au/about/news/2026/familiar-faces-help-children-develop-emotional-understanding/" target="_blank" rel="noopener">
-    <img src="{{ '/images/familiar-faces.jpg' | relative_url }}" alt="Describe the image here for screen readers">
+    Familiar faces help children develop emotional understanding
   </a>
-  <div class="news-text">
-    <h3>In the news</h3>
-    <a href="https://adelaide.edu.au/about/news/2026/familiar-faces-help-children-develop-emotional-understanding/" target="_blank" rel="noopener">
-      Familiar faces help children develop emotional understanding
-    </a>
-    <br>
-    <small>Adelaide University News, 2026</small>
-  </div>
 </div>
