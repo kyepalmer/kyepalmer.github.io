@@ -18,9 +18,13 @@ I am originally from Adelaide, Australia, where I have been completing a PhD und
 
 I am open to research roles broadly in the space of developmental, social, and cognitive psychology.
 
-<div style="border: 1px solid #d0d7de; border-radius: 6px; padding: 0.7em 1em; margin: 1.5em 0; display: flex; align-items: center; gap: 0.8em;">
-  <img src="/images/familiar-faces.jpg" alt="" style="width: 40px; height: 40px; object-fit: cover; border-radius: 4px; flex-shrink: 0;">
-  <a href="https://adelaide.edu.au/about/news/2026/familiar-faces-help-children-develop-emotional-understanding/" target="_blank" rel="noopener">
-    Familiar faces help children develop emotional understanding
-  </a>
+<h2 style="margin-top: 1.5em; margin-bottom: 0.5em;">In the News</h2>
+<div style="border: 1px solid #d0d7de; border-radius: 6px; padding: 1em 1.3em; margin: 0 0 1.5em 0; display: flex; align-items: center; gap: 1.1em;">
+  <img src="/images/familiar-faces.jpg" alt="" style="width: 96px; height: 64px; object-fit: cover; border-radius: 4px; flex-shrink: 0;">
+  <div>
+    <a href="https://adelaide.edu.au/about/news/2026/familiar-faces-help-children-develop-emotional-understanding/" target="_blank" rel="noopener">
+      Familiar faces help children develop emotional understanding
+    </a>
+    <div style="font-size: 0.85em; opacity: 0.7; margin-top: 0.25em;">Adelaide University News, 2026</div>
+  </div>
 </div>
